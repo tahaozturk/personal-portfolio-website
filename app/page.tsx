@@ -160,7 +160,7 @@ export default function Portfolio() {
                   {
                     title: "Wingmate Racers",
                     description:
-                      "Two-seat sky racing for iPhone, iPad and Android. Fly, fire, or both at once through a 25-level career, solo against AI or crewed up with a friend online.",
+                      "Two-seat sky racing for iPhone, iPad and Android. Fly, fire, or both at once through a 36-level career, crew up with a friend, or race up to seven others in Versus.",
                     tags: ["Game", "iOS", "Android", "Racing", "Co-op"],
                     link: "/wingmate-racers/",
                   },
