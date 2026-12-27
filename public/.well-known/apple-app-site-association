@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "83V6B92RT4.com.tahaozturk.wingmateracers"
+        ],
+        "components": [
+          {
+            "/": "/wingmate-racers/",
+            "?": {
+              "crew": "????"
+            },
+            "comment": "an invite link; the page itself stays in the browser"
+          }
+        ]
+      }
+    ]
+  }
+}

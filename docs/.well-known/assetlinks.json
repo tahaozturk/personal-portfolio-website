@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tahaozturk.wingmateracers",
+      "sha256_cert_fingerprints": [
+        "1C:64:28:8D:86:4B:A7:AA:4C:28:9E:27:02:91:FA:9E:F1:F4:EA:67:25:7C:C2:EB:3D:06:82:01:6D:3E:C2:4C"
+      ]
+    }
+  }
+]
